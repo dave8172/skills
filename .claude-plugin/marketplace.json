@@ -4,7 +4,7 @@
     "name": "dave8172"
   },
   "metadata": {
-    "description": "Agent skills by dave8172: Upwork job sweeps, article-to-video explainers, RAM cleanup for agent machines, and clean session handoffs",
+    "description": "Agent skills by dave8172: Upwork job sweeps, article-to-video explainers, RAM cleanup for agent machines, clean session handoffs, and workspace decluttering",
     "version": "1.0.0"
   },
   "plugins": [
@@ -17,7 +17,8 @@
         "./skills/upsweep",
         "./skills/vidpipe",
         "./skills/clean-ram",
-        "./skills/close-session"
+        "./skills/close-session",
+        "./skills/dream"
       ]
     },
     {
@@ -54,6 +55,15 @@
       "strict": false,
       "skills": [
         "./skills/close-session"
+      ]
+    },
+    {
+      "name": "dream",
+      "description": "Declutter an agent's workspace like sleep: compact memory and docs, clear old sessions and caches, fold or retire dormant repos, with your approval",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/dream"
       ]
     }
   ]

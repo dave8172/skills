@@ -1,6 +1,6 @@
 ---
 name: close-session
-description: End a working session cleanly so the next one continues without re-reading, re-asking or re-discovering. Saves only what is worth keeping (state, decisions, preferences, gotchas) into the user's existing memory or notes system in compact, sectioned form, or recommends a minimal one if there is none. Then reports what is still open: uncommitted work, unkept promises, the next step. Use when the user says "close the session", "log the useful things and close cleanly", "wrap up", "save context for next time", or runs /close-session.
+description: 'End a working session cleanly so the next one continues without re-reading, re-asking or re-discovering. Saves only what is worth keeping (state, decisions, preferences, gotchas) into the user''s existing memory or notes system in compact, sectioned form, or recommends a minimal one if there is none. Then reports what is still open: uncommitted work, unkept promises, the next step. Use when the user says "close the session", "log the useful things and close cleanly", "wrap up", "save context for next time", or runs /close-session.'
 ---
 
 # close-session

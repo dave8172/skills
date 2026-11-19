@@ -8,6 +8,7 @@
 | [**vidpipe**](skills/vidpipe) | Silent 720p videos paced so every word can be read: an explainer from an article (at most 60 s), or a demo of a real web app running, recorded live and filmed frame by frame at real speed (at most 120 s). |
 | [**clean-ram**](skills/clean-ram) | Frees memory on a small Linux machine: finds the browsers and dev servers that agent sessions left behind, and stops the ones you approve. |
 | [**close-session**](skills/close-session) | Ends a session cleanly: saves what the next session needs into your memory or notes, compactly and in sections. |
+| [**dream**](skills/dream) | Declutters your agent's workspace like sleep: compacts memory and docs, clears old sessions and caches, folds or retires dormant repos. Removes nothing without your OK. |
 
 ## Install
 
@@ -28,6 +29,7 @@ To update later, run `npx skills update`.
 /plugin install vidpipe --marketplace dave8172/skills
 /plugin install clean-ram --marketplace dave8172/skills
 /plugin install close-session --marketplace dave8172/skills
+/plugin install dream --marketplace dave8172/skills
 /plugin install all --marketplace dave8172/skills              # every skill
 ```
 
