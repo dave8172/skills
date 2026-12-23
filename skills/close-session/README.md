@@ -8,7 +8,9 @@ Say **"close the session"** (or run `/close-session`) before you quit, and the a
 - save only what the next session needs: where the work stands, decisions and why, your corrections, gotchas, pointers
 - write it compactly, one line per fact under fixed headings, so a later session reads one section instead of a whole file
 - update or delete old entries instead of adding duplicates
-- list what's still open: uncommitted work, processes it started, the next step
+- raise anything that conflicts with your rules or past decisions instead of overwriting them
+- list what's still open: uncommitted work, processes and scratch files it left, the next step
+- put each item that waits on you as one question: approve, later or decline
 - give you a one-line prompt to resume with
 
 No memory system yet? It recommends a small one (an index file plus topic files) and sets it up if you agree. In a chat app with no files, it gives you a handoff block to paste instead.

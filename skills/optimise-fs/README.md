@@ -1,8 +1,8 @@
-# dream
+# optimise-fs
 
-**A sleep-style cleanup for your agent's workspace, so the next session is cheaper, sharper and less likely to make things up.**
+**A cleanup for your agent's workspace, so the next session is cheaper, sharper and less likely to make things up.**
 
-Say **"dream"** (or run `/dream`) and the agent will:
+Say **"optimise the workspace"** (or run `/optimise-fs`) and the agent will:
 
 - shrink what loads into every session: the memory index, `CLAUDE.md` / `AGENTS.md`, plans
 - merge duplicate memories, drop superseded ones, and keep every rule with its reason
@@ -16,11 +16,13 @@ It deletes, stops, commits, pushes and deploys nothing without your OK. Text it 
 ## Install
 
 ```
-npx skills add dave8172/skills --skill dream
+npx skills add dave8172/skills --skill optimise-fs
 ```
 
-Claude Code plugin: `/plugin install dream --marketplace dave8172/skills`.
+Claude Code plugin: `/plugin install optimise-fs --marketplace dave8172/skills`.
 
 Needs nothing else. Repo steps use `git`, and GitHub steps use the `gh` CLI. Works in any agent that reads `SKILL.md` files.
+
+This skill was called `dream` until December 2026.
 
 MIT licensed. Made by [@dave8172](https://x.com/dave8172).

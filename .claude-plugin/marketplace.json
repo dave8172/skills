@@ -18,7 +18,7 @@
         "./skills/vidpipe",
         "./skills/clean-ram",
         "./skills/close-session",
-        "./skills/dream"
+        "./skills/optimise-fs"
       ]
     },
     {
@@ -58,12 +58,12 @@
       ]
     },
     {
-      "name": "dream",
-      "description": "Declutter an agent's workspace like sleep: compact memory and docs, clear old sessions and caches, fold or retire dormant repos, with your approval",
+      "name": "optimise-fs",
+      "description": "Declutter an agent's workspace: compact memory and docs, clear old sessions and caches, fold or retire dormant repos, with your approval",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/dream"
+        "./skills/optimise-fs"
       ]
     }
   ]

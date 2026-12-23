@@ -1,11 +1,11 @@
 ---
-name: dream
-description: A sleep-style declutter of an agent's workspace, so later sessions cost fewer tokens, stay focused and make fewer mistakes. Consolidates memory and instruction files, restructures docs into one uniform shape, clears old agent sessions, caches and leftover files, and folds, retires or archives dormant repos. Nothing is deleted, stopped, pushed or deployed without the user's approval. Use when the user says "dream", "declutter", "clean up the workspace", "compact memory", or runs /dream.
+name: optimise-fs
+description: Declutters an agent's workspace on disk, so later sessions cost fewer tokens, stay focused and make fewer mistakes. Consolidates memory and instruction files, restructures docs into one uniform shape, clears old agent sessions, caches and leftover files, and folds, retires or archives dormant repos. Nothing is deleted, stopped, pushed or deployed without the user's approval. Use when the user says "optimise the workspace", "optimise fs", "dream", "declutter", "clean up the workspace", "compact memory", or runs /optimise-fs.
 ---
 
-# dream
+# optimise-fs
 
-Like sleep: keep what's useful, compact it, discard the rest. Like house cleaning: every item has one place, and junk leaves the house. The point is a cheaper, sharper next session. **Nothing may break.**
+Keep what's useful, compact it, discard the rest. Like house cleaning: every item has one place, and junk leaves the house. The point is a cheaper, sharper next session. **Nothing may break.**
 
 Work one area at a time: memory and instruction files, then docs, then files and sessions, then repos. Run every command yourself and read the output.
 
@@ -24,9 +24,10 @@ Work one area at a time: memory and instruction files, then docs, then files and
 - What's live: running agent sessions, services, scheduled jobs (`crontab -l`, systemd timers), containers. Anything a schedule or service points at must keep existing.
 - What loads every session: the harness's memory index, `CLAUDE.md` / `AGENTS.md` / `GEMINI.md` and similar, skill descriptions. Measure their bytes. This is the main token cost.
 - Every repo's state: uncommitted changes, unpushed commits, remote or none, last commit date.
+- **Write down the before numbers:** bytes loaded every session, the longest sections in the docs, docs that no index or router points to.
 - Disk: the biggest folders, caches, build output, temp folders, container images and volumes.
 
-## 1. Consolidate (dreaming)
+## 1. Consolidate
 
 Order by cost: what loads every session first.
 
@@ -34,6 +35,14 @@ Order by cost: what loads every session first.
 2. **Memory files:** merge entries that are really one topic. Remove what is superseded, or what only repeats a doc or the code. Shrink long files to what a future session would act on. Fix every link to a merged or removed entry.
 3. **Instruction files and plans:** rewrite superseded sections so the file says what is true now. History belongs in git or a dated log, not in the always-loaded file.
 4. **Large docs:** compact narrative and changelog-style text. Move valuable detail into an existing doc rather than deleting it. Before renaming or removing a heading, grep for anything that cites it.
+
+In every file, outline first (`grep -n '^#'`), then go section by section:
+
+- **Stale:** finished next steps, answered questions, "waiting on" that arrived, state a newer line replaced. Rewrite or delete.
+- **Duplicate:** keep the fact in the file its subject belongs to, a pointer elsewhere.
+- **Too long:** split a section over about 8,000 characters by subject or date. Growing logs become one-line dated rows, with a short block of patterns on top that is rewritten, never appended to.
+- **Guard:** before deleting a line, grep the decisions, rules and archive for its subject. If it reopens something the user retired, raise it.
+- **Lists in a database:** refresh a text dump older than its database. Report rows stuck in one status; never delete rows.
 
 Verify with a script: every memory file is indexed, every index link resolves, every internal link points at something that exists.
 
@@ -73,7 +82,7 @@ Before any of these, grep for what depends on the repo: live demos, published li
 - Add one line to the dated log, if there is one.
 
 Report briefly:
-- what shrank: bytes loaded every session, before and after, and disk freed
+- what shrank, before and after: bytes loaded every session, longest sections, unindexed docs, disk
 - what was folded, retired, archived or deleted, and where its backup is
 - risks found (for example, code with no backup)
 - decisions that are the user's
