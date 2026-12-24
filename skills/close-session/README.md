@@ -9,13 +9,14 @@ Say **"close the session"** (or run `/close-session`) before you quit, and the a
 - write it compactly, one line per fact under fixed headings, so a later session reads one section instead of a whole file
 - update or delete old entries instead of adding duplicates
 - raise anything that conflicts with your rules or past decisions instead of overwriting them
-- list what's still open: uncommitted work, processes and scratch files it left, the next step
+- stop processes it started and delete scratch files it made; list any it isn't sure of
+- list what's still open: uncommitted work, the next step
 - put each item that waits on you as one question: approve, later or decline
 - give you a one-line prompt to resume with
 
 No memory system yet? It recommends a small one (an index file plus topic files) and sets it up if you agree. In a chat app with no files, it gives you a handoff block to paste instead.
 
-It never stores secret values. It never stops processes, since another session may still need them. It never commits, pushes or deletes your work unless you or your project's rules say so.
+It never stores secret values. It stops processes it started and deletes scratch files it made, but leaves anything it can't prove is its own. It never commits, pushes or deletes your work unless you or your project's rules say so.
 
 ## Install
 
